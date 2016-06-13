@@ -15,6 +15,6 @@ And these (taken from the above thread post)
 * OpenAL - https://github.com/carstene1ns/openal-soft-wii ?
 * modplug
 * mpg123
-* libvorbis
-* Box2D
-* Freetype 2
+* libvorbis - https://sourceforge.net/p/openbor/tools/2733/
+* Box2D - http://forum.wiibrew.org/read.php?11,74736,74736
+* Freetype 2 - https://sourceforge.net/projects/freetypegx/?source=directory
