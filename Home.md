@@ -9,7 +9,7 @@ As I find either ports or helpful links, I will post them here.
 Apparently needed items:
 * Lua - https://github.com/carstene1ns/lua51-wii/
 And these (taken from the above thread post)
-* SDL (apparently it does, but barely)
+* SDL - https://github.com/dborth/sdl-wii
 * DevIL - https://github.com/carstene1ns/portlibs-wii/tree/master/devil
 * PhysFS - https://github.com/carstene1ns/physfs20-wii/
 * OpenAL - https://github.com/carstene1ns/openal-soft-wii ?
