@@ -13,7 +13,7 @@ And these (taken from the above thread post)
 * DevIL - https://github.com/carstene1ns/portlibs-wii/tree/master/devil
 * PhysFS - https://github.com/carstene1ns/physfs20-wii/
 * OpenAL - https://github.com/carstene1ns/openal-soft-wii ?
-* modplug (or "openmpt" from http://www.openmpt.org/) - https://wiki.openmpt.org/Main_Page
+* modplug (or "openmpt" from http://www.openmpt.org/) - https://github.com/schismtracker/schismtracker
 * mpg123
 * libvorbis - https://sourceforge.net/p/openbor/tools/2733/
 * Box2D - http://forum.wiibrew.org/read.php?11,74736,74736
